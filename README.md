@@ -1,5 +1,8 @@
 # FORM-20564: Exact Initial Bits of the Halting Probability $\Omega\sb U$ (Open Problem 4 of Calude & Calude, 2013)
 
+[![unsolved-science PR #4888](https://img.shields.io/badge/unsolved--science-PR%20%234888-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4888)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](OmegaCaludeU.lean)
+
 This directory contains a self-contained Lean 4 (`v4.36.0`, `Init`-only) formalization and independent Python verification resolving **Open Problem 4 (Dinneen [16])** of:
 
 - Cristian S. Calude and Elena Calude, *"Algorithmic Complexity of Mathematical Problems: An Overview of Results and Open Problems"*, CDMTCS Research Report 410 (Nov. 2011 / Nov. 2012); *International Journal of Unconventional Computing* **9** (3–4), 327–343 (2013). OpenAlex: `W2396918430`.
