@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20564: Exact Initial Bits of the Halting Probability $\\Omega\\sb U$ (Open Problem 4 of Calude & Calude, 2013)",
+  "description": "Lean 4 (v4.36.0) certification of exact initial 6 binary bits (0.001011...) and exact rational 8 bits (0.00101110...) of Chaitin's halting probability Omega_U for Calude & Calude's universal register machine U",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
